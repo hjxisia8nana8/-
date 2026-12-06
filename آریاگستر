@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b32">
+<title>آریاگستر | خلاقیت امروز، فناوری فردا</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --bg:#071b32;
+ --card:#102b46;
+ --blue:#168bfa;
+ --green:#00d6a0;
+ --white:#f4faff;
+ --muted:#a9bfd2;
+}
+body{
+ font-family:Tahoma,Arial,sans-serif;
+ background:var(--bg);
+ color:var(--white);
+ line-height:1.9;
+}
+a{text-decoration:none;color:inherit}
+header{
+ padding:16px 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:#0b223b;
+ border-bottom:1px solid #24415a;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{font-size:23px;font-weight:bold}
+.logo span{color:var(--green)}
+nav{display:flex;gap:17px;font-size:13px}
+nav a:hover{color:var(--green)}
+.hero{
+ padding:75px 7% 65px;
+ text-align:center;
+ background:radial-gradient(ellipse at top,#174c70,#071b32 70%);
+}
+.hero .tag{
+ display:inline-block;
+ padding:5px 16px;
+ border:1px solid #00d6a0;
+ border-radius:30px;
+ color:var(--green);
+ font-size:12px;
+ margin-bottom:18px;
+}
+.hero h1{font-size:38px;line-height:1.7}
+.hero h1 span{
+ background:linear-gradient(90deg,#168bfa,#00d6a0);
+ -webkit-background-clip:text;
+ color:transparent;
+}
+.hero p{color:var(--muted);max-width:550px;margin:12px auto 25px}
+.btn{
+ display:inline-block;
+ padding:11px 24px;
+ border-radius:12px;
+ background:linear-gradient(100deg,#168bfa,#00c99b);
+ color:white;
+ font-weight:bold;
+ font-size:14px;
+}
+section{padding:55px 7%}
+.section-title{text-align:center;margin-bottom:28px}
+.section-title h2{font-size:25px}
+.section-title p{color:var(--muted);font-size:13px}
+.about{
+ background:#0b223b;
+ border:1px solid #24415a;
+ border-radius:20px;
+ padding:25px;
+ text-align:center;
+}
+.about p{color:var(--muted);font-size:14px}
+.products{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:15px;
+}
+.product{
+ background:var(--card);
+ border:1px solid #24445e;
+ border-radius:17px;
+ padding:19px;
+ transition:.2s;
+}
+.product:hover{transform:translateY(-4px);border-color:var(--green)}
+.app-icon{
+ width:53px;height:53px;
+ display:grid;place-items:center;
+ background:linear-gradient(135deg,#168bfa,#00d6a0);
+ border-radius:15px;
+ font-size:25px;
+ margin-bottom:12px;
+}
+.product h3{font-size:16px}
+.product p{font-size:12px;color:var(--muted);margin:7px 0 12px}
+.product small{color:var(--green)}
+.download{
+ display:inline-block;
+ margin-top:10px;
+ background:#173d59;
+ padding:7px 13px;
+ border-radius:9px;
+ font-size:12px;
+ color:var(--green);
+}
+.news-box{
+ background:linear-gradient(120deg,#123b58,#123c43);
+ padding:25px;
+ border-radius:18px;
+ text-align:center;
+}
+.news-box p{color:#c4d9e8;font-size:13px;margin:8px 0}
+.contact{
+ text-align:center;
+ background:#0b223b;
+ border-radius:20px;
+ padding:25px;
+}
+.contact p{color:var(--muted);font-size:13px;margin:8px}
+footer{
+ text-align:center;
+ padding:25px 10px;
+ background:#061426;
+ color:var(--muted);
+ font-size:12px;
+ border-top:1px solid #20384f;
+}
+footer strong{color:var(--green)}
+@media(max-width:600px){
+ header{padding:12px 4%;flex-wrap:wrap;gap:10px}
+ .logo{font-size:19px}
+ nav{width:100%;justify-content:center;gap:13px;font-size:11px}
+ .hero{padding:55px 5%}
+ .hero h1{font-size:29px}
+ section{padding:40px 5%}
+ .products{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">✦ آریا<span>گستر</span></div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#about">درباره ما</a>
+  <a href="#products">محصولات</a>
+  <a href="#contact">پشتیبانی</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="tag">تیم توسعه نرم‌افزار آریاگستر</div>
+ <h1>به دنیای <span>آریاگستر</span> خوش آمدید</h1>
+ <p>ایده‌های خلاقانه را به تجربه‌های دیجیتال تبدیل می‌کنیم. اینجا خانه برنامه‌ها و بازی‌های ساخته‌شده توسط آریاگستر است.</p>
+ <a class="btn" href="#products">مشاهده محصولات ←</a>
+</section>
+
+<section id="about">
+ <div class="section-title">
+  <h2>درباره آریاگستر</h2>
+  <p>خلاقیت، فناوری و تجربه‌ای تازه</p>
+ </div>
+ <div class="about">
+  <h3>✦ آریاگستر چیست؟</h3>
+  <p>آریاگستر یک تیم توسعه نرم‌افزار و بازی است که با هدف ساخت محصولات دیجیتال خلاقانه و کاربردی فعالیت می‌کند.</p>
+  <p style="color:#00d6a0;margin-top:12px;font-weight:bold">خلاقیت امروز، فناوری فردا</p>
+ </div>
+</section>
+
+<section id="products">
+ <div class="section-title">
+  <h2>محصولات آریاگستر</h2>
+  <p>برنامه‌ها و بازی‌های ما را بشناسید</p>
+ </div>
+
+ <div class="products">
+  <div class="product">
+   <div class="app-icon">😂</div>
+   <h3>جوکینو</h3>
+   <p>دنیایی از جوک‌های متنوع و سرگرم‌کننده برای لحظات شاد شما.</p>
+   <small>برنامه سرگرمی</small>
+   <br>
+   <a class="download" href="#" onclick="alert('لینک دانلود به‌زودی اضافه می‌شود');return false">دانلود برنامه</a>
+  </div>
+
+  <div class="product">
+   <div class="app-icon">🕌</div>
+   <h3>مذهبیان</h3>
+   <p>مجموعه‌ای از محتوای مذهبی، دعاها و مطالب معنوی.</p>
+   <small>برنامه مذهبی</small>
+   <br>
+   <a class="download" href="#" onclick="alert('لینک دانلود به‌زودی اضافه می‌شود');return false">دانلود برنامه</a>
+  </div>
+
+  <div class="product">
+   <div class="app-icon">🎮</div>
+   <h3>بازی‌های آریاگستر</h3>
+   <p>تجربه بازی‌های ساخته‌شده توسط تیم توسعه آریاگستر.</p>
+   <small>بازی اندرویدی</small>
+   <br>
+   <a class="download" href="#" onclick="alert('بازی‌ها به‌زودی معرفی می‌شوند');return false">مشاهده بازی‌ها</a>
+  </div>
+
+  <div class="product">
+   <div class="app-icon">🚀</div>
+   <h3>محصولات آینده</h3>
+   <p>پروژه‌های جدید و ایده‌های تازه در راه هستند.</p>
+   <small>به‌زودی</small>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="news-box">
+  <h2>اخبار و اطلاعیه‌ها</h2>
+  <p>آخرین اخبار، معرفی محصولات و انتشار نسخه‌های جدید آریاگستر.</p>
+  <span style="color:#00d6a0;font-size:13px">اخبار جدید به‌زودی منتشر می‌شوند.</span>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="section-title">
+  <h2>پشتیبانی آریاگستر</h2>
+  <p>ما آماده شنیدن نظرات و پیشنهادهای شما هستیم.</p>
+ </div>
+ <div class="contact">
+  <h3>📩 ارتباط با ما</h3>
+  <p>برای ارتباط با تیم آریاگستر، راه ارتباطی رسمی به‌زودی در این قسمت قرار می‌گیرد.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong>✦ آریاگستر</strong>
+ <p>خلاقیت امروز، فناوری فردا</p>
+ <p>تمام حقوق برای تیم آریاگستر محفوظ است.</p>
+ <p>© 2026 AryaGostar</p>
+</footer>
+
+</body>
+</html>
