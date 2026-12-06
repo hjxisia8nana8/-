@@ -4,250 +4,295 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071b32">
-<title>آریاگستر | خلاقیت امروز، فناوری فردا</title>
+<meta name="theme-color" content="#087eae">
+<title>جوکینو ۱.۵ | آریاگستر</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box}
 :root{
- --bg:#071b32;
- --card:#102b46;
- --blue:#168bfa;
- --green:#00d6a0;
- --white:#f4faff;
- --muted:#a9bfd2;
+--bg:#effbfa;--card:#fff;--text:#173b48;
+--muted:#6d9299;--primary:#079caa;--border:#d5eeea
 }
-body{
- font-family:Tahoma,Arial,sans-serif;
- background:var(--bg);
- color:var(--white);
- line-height:1.9;
+body.dark{
+--bg:#102b35;--card:#193e48;--text:#e8ffff;
+--muted:#a0c9ca;--primary:#28c5b2;--border:#28515a
 }
-a{text-decoration:none;color:inherit}
-header{
- padding:16px 6%;
- display:flex;
- align-items:center;
- justify-content:space-between;
- background:#0b223b;
- border-bottom:1px solid #24415a;
- position:sticky;
- top:0;
- z-index:10;
-}
-.logo{font-size:23px;font-weight:bold}
-.logo span{color:var(--green)}
-nav{display:flex;gap:17px;font-size:13px}
-nav a:hover{color:var(--green)}
-.hero{
- padding:75px 7% 65px;
- text-align:center;
- background:radial-gradient(ellipse at top,#174c70,#071b32 70%);
-}
-.hero .tag{
- display:inline-block;
- padding:5px 16px;
- border:1px solid #00d6a0;
- border-radius:30px;
- color:var(--green);
- font-size:12px;
- margin-bottom:18px;
-}
-.hero h1{font-size:38px;line-height:1.7}
-.hero h1 span{
- background:linear-gradient(90deg,#168bfa,#00d6a0);
- -webkit-background-clip:text;
- color:transparent;
-}
-.hero p{color:var(--muted);max-width:550px;margin:12px auto 25px}
-.btn{
- display:inline-block;
- padding:11px 24px;
- border-radius:12px;
- background:linear-gradient(100deg,#168bfa,#00c99b);
- color:white;
- font-weight:bold;
- font-size:14px;
-}
-section{padding:55px 7%}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title h2{font-size:25px}
-.section-title p{color:var(--muted);font-size:13px}
-.about{
- background:#0b223b;
- border:1px solid #24415a;
- border-radius:20px;
- padding:25px;
- text-align:center;
-}
-.about p{color:var(--muted);font-size:14px}
-.products{
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:15px;
-}
-.product{
- background:var(--card);
- border:1px solid #24445e;
- border-radius:17px;
- padding:19px;
- transition:.2s;
-}
-.product:hover{transform:translateY(-4px);border-color:var(--green)}
-.app-icon{
- width:53px;height:53px;
- display:grid;place-items:center;
- background:linear-gradient(135deg,#168bfa,#00d6a0);
- border-radius:15px;
- font-size:25px;
- margin-bottom:12px;
-}
-.product h3{font-size:16px}
-.product p{font-size:12px;color:var(--muted);margin:7px 0 12px}
-.product small{color:var(--green)}
-.download{
- display:inline-block;
- margin-top:10px;
- background:#173d59;
- padding:7px 13px;
- border-radius:9px;
- font-size:12px;
- color:var(--green);
-}
-.news-box{
- background:linear-gradient(120deg,#123b58,#123c43);
- padding:25px;
- border-radius:18px;
- text-align:center;
-}
-.news-box p{color:#c4d9e8;font-size:13px;margin:8px 0}
-.contact{
- text-align:center;
- background:#0b223b;
- border-radius:20px;
- padding:25px;
-}
-.contact p{color:var(--muted);font-size:13px;margin:8px}
-footer{
- text-align:center;
- padding:25px 10px;
- background:#061426;
- color:var(--muted);
- font-size:12px;
- border-top:1px solid #20384f;
-}
-footer strong{color:var(--green)}
-@media(max-width:600px){
- header{padding:12px 4%;flex-wrap:wrap;gap:10px}
- .logo{font-size:19px}
- nav{width:100%;justify-content:center;gap:13px;font-size:11px}
- .hero{padding:55px 5%}
- .hero h1{font-size:29px}
- section{padding:40px 5%}
- .products{grid-template-columns:1fr}
-}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;transition:.2s}
+header{background:linear-gradient(135deg,#087eae,#08b99a);color:white;padding:25px 18px 30px;border-radius:0 0 28px 28px}
+.top{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:27px;font-weight:bold}
+.version{font-size:11px;opacity:.8;margin-top:6px}
+.iconbtn{border:1px solid #ffffff55;background:#ffffff20;color:white;border-radius:13px;padding:10px;font-size:19px}
+.subtitle{margin-top:19px;font-size:13px;opacity:.9}
+.container{max-width:650px;margin:auto;padding:17px}
+.search{width:100%;padding:15px;border:1px solid var(--border);border-radius:15px;background:var(--card);color:var(--text);outline:none;font-size:14px;margin-bottom:15px}
+.tabs{display:flex;gap:8px;overflow:auto;padding-bottom:12px}
+.tab{white-space:nowrap;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:20px;padding:10px 15px;font-size:12px}
+.tab.active{background:var(--primary);color:white;border-color:var(--primary)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:22px;margin-top:12px;box-shadow:0 5px 20px #00000008}
+.cardhead{display:flex;justify-content:space-between;align-items:center}
+.tag{color:var(--primary);font-size:12px}
+.joketext{font-size:19px;line-height:2.2;text-align:center;padding:22px 4px;min-height:145px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1;min-width:90px;padding:12px 8px;border:0;border-radius:13px;background:var(--bg);color:var(--text);font-size:12px}
+.btn.primary{background:var(--primary);color:white}
+.btn:active{transform:scale(.97)}
+.heart{font-size:22px;border:0;background:none;color:#f05b82}
+.sectiontitle{font-size:15px;font-weight:bold;margin:22px 3px 12px}
+.stats{display:flex;gap:10px;margin-top:15px}
+.stat{flex:1;text-align:center;background:var(--card);border:1px solid var(--border);padding:13px 5px;border-radius:15px}
+.stat b{display:block;font-size:19px;color:var(--primary)}
+.stat span{font-size:11px;color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:30px 5px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:25px}
+.support-card{position:relative;overflow:hidden;margin:22px 0;padding:24px 18px;border-radius:25px;background:linear-gradient(135deg,#49283e,#8c456a,#d78da9);border:1px solid #f5d28a;box-shadow:0 8px 25px #c77b9b45;color:white;text-align:center}
+.support-card:before,.support-card:after{content:"✦";position:absolute;color:#ffe7a0;font-size:28px;animation:twinkle 1.8s infinite alternate}
+.support-card:before{top:12px;right:17px}
+.support-card:after{bottom:15px;left:20px;animation-delay:.7s}
+.support-stars{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.support-stars span{position:absolute;color:#ffe6a2;animation:floatStar 3s infinite ease-in-out}
+.support-stars span:nth-child(1){top:20%;left:18%;animation-delay:.3s}
+.support-stars span:nth-child(2){top:65%;right:12%;animation-delay:1s}
+.support-stars span:nth-child(3){top:12%;right:42%;animation-delay:1.5s}
+.support-stars span:nth-child(4){bottom:15%;left:40%;animation-delay:.8s}
+.support-title{position:relative;font-size:22px;color:#ffe4a0;margin:4px 0 12px;text-shadow:0 0 12px #ffd77888}
+.support-desc{position:relative;font-size:13px;line-height:2;color:#ffeaf2;margin:0 0 18px}
+.support-button{position:relative;width:100%;padding:15px;border:2px solid #fff0c1;border-radius:17px;background:linear-gradient(135deg,#ffe4a0,#f6a8c8);color:#65344c;font-size:15px;font-weight:bold;box-shadow:0 0 15px #ffd77877;animation:glow 2s infinite alternate}
+.support-note{position:relative;font-size:10px;color:#ffe6ef;margin-top:13px}
+@keyframes twinkle{from{opacity:.35;transform:scale(.8) rotate(0)}to{opacity:1;transform:scale(1.3) rotate(25deg)}}
+@keyframes floatStar{0%,100%{transform:translateY(0) scale(.8);opacity:.5}50%{transform:translateY(-9px) scale(1.3);opacity:1}}
+@keyframes glow{from{box-shadow:0 0 8px #ffd77855}to{box-shadow:0 0 22px #ffd778cc}}
+.modal{display:none;position:fixed;inset:0;z-index:100;background:#0009;align-items:center;justify-content:center;padding:15px}
+.modal.show{display:flex}
+.modal-box{width:100%;max-width:420px;max-height:90vh;overflow:auto;border-radius:25px;padding:22px;background:linear-gradient(150deg,#40263a,#70415e);border:1px solid #f4d18a;color:#fff;box-shadow:0 10px 40px #0006;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-head{display:flex;justify-content:space-between;align-items:center;color:#ffe3a0;font-size:19px;font-weight:bold}
+.close-modal{border:0;background:#ffffff20;color:white;border-radius:10px;padding:8px 12px;font-size:20px}
+.modal-desc{text-align:center;color:#ffd9e8;font-size:12px;line-height:2}
+.amount-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:17px 0}
+.amount{border:1px solid #e8b6ca;border-radius:13px;background:#68445d;color:#fff0f5;padding:13px 5px;font-size:12px}
+.amount.active{background:linear-gradient(135deg,#ffe3a0,#f3a5c5);color:#542c43;border:2px solid #fff0c0;font-weight:bold}
+.custom-label{font-size:12px;color:#ffe2ed;display:block;margin-bottom:8px}
+.custom-input{width:100%;padding:13px;border-radius:12px;border:1px solid #d99ab7;background:#fff7fa;color:#512b42;font-size:14px;outline:none}
+.selected-amount{margin:15px 0;padding:15px;border-radius:14px;background:#ffffff15;text-align:center;color:#ffe2a0}
+.selected-amount strong{display:block;font-size:21px;margin-top:8px}
+.payment-disabled{width:100%;padding:14px;border:0;border-radius:14px;background:#9a8391;color:#f7eaf0;font-size:13px}
+.payment-info{text-align:center;font-size:10px;color:#eacbd9;line-height:2;margin-top:12px}
 </style>
 </head>
 <body>
-
 <header>
- <div class="logo">✦ آریا<span>گستر</span></div>
- <nav>
-  <a href="#home">خانه</a>
-  <a href="#about">درباره ما</a>
-  <a href="#products">محصولات</a>
-  <a href="#contact">پشتیبانی</a>
- </nav>
+<div class="top">
+<div>
+<div class="logo">😂 جوکینو</div>
+<div class="version">نسخه ۱.۵ | سرگرمی همیشه همراه تو</div>
+</div>
+<button class="iconbtn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+</div>
+<div class="subtitle">اینجا خنده تعطیل نیست! 😁</div>
 </header>
-
-<main>
-<section class="hero" id="home">
- <div class="tag">تیم توسعه نرم‌افزار آریاگستر</div>
- <h1>به دنیای <span>آریاگستر</span> خوش آمدید</h1>
- <p>ایده‌های خلاقانه را به تجربه‌های دیجیتال تبدیل می‌کنیم. اینجا خانه برنامه‌ها و بازی‌های ساخته‌شده توسط آریاگستر است.</p>
- <a class="btn" href="#products">مشاهده محصولات ←</a>
+<main class="container">
+<input class="search" id="search" placeholder="🔎 دنبال چه جوکی می‌گردی؟" oninput="render()">
+<div class="tabs">
+<button class="tab active" data-cat="همه" onclick="setCat(this)">همه جوک‌ها</button>
+<button class="tab" data-cat="مدرسه" onclick="setCat(this)">🏫 مدرسه</button>
+<button class="tab" data-cat="فناوری" onclick="setCat(this)">💻 فناوری</button>
+<button class="tab" data-cat="روزمره" onclick="setCat(this)">😂 روزمره</button>
+<button class="tab" data-cat="علاقه‌مندی" onclick="setCat(this)">❤️ علاقه‌مندی‌ها</button>
+</div>
+<div class="stats">
+<div class="stat"><b id="total">۶۰</b><span>تعداد جوک‌ها</span></div>
+<div class="stat"><b id="favCount">۰</b><span>علاقه‌مندی‌ها</span></div>
+<div class="stat"><b id="shown">۰</b><span>نمایش داده شده</span></div>
+</div>
+<section class="support-card">
+<div class="support-stars"><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div>
+<div class="support-title">💖 حمایت از سازنده</div>
+<p class="support-desc">با حمایت خودت به رشد و بهتر شدن جوکینو و برنامه‌های آریاگستر کمک کن.<br>هر حمایت، یک قدم به جلو ✨</p>
+<button class="support-button" onclick="openSupport()">💗 انتخاب مبلغ حمایت</button>
+<div class="support-note">ساخته‌شده توسط تیم آریاگستر ✨</div>
 </section>
-
-<section id="about">
- <div class="section-title">
-  <h2>درباره آریاگستر</h2>
-  <p>خلاقیت، فناوری و تجربه‌ای تازه</p>
- </div>
- <div class="about">
-  <h3>✦ آریاگستر چیست؟</h3>
-  <p>آریاگستر یک تیم توسعه نرم‌افزار و بازی است که با هدف ساخت محصولات دیجیتال خلاقانه و کاربردی فعالیت می‌کند.</p>
-  <p style="color:#00d6a0;margin-top:12px;font-weight:bold">خلاقیت امروز، فناوری فردا</p>
- </div>
-</section>
-
-<section id="products">
- <div class="section-title">
-  <h2>محصولات آریاگستر</h2>
-  <p>برنامه‌ها و بازی‌های ما را بشناسید</p>
- </div>
-
- <div class="products">
-  <div class="product">
-   <div class="app-icon">😂</div>
-   <h3>جوکینو</h3>
-   <p>دنیایی از جوک‌های متنوع و سرگرم‌کننده برای لحظات شاد شما.</p>
-   <small>برنامه سرگرمی</small>
-   <br>
-   <a class="download" href="#" onclick="alert('لینک دانلود به‌زودی اضافه می‌شود');return false">دانلود برنامه</a>
-  </div>
-
-  <div class="product">
-   <div class="app-icon">🕌</div>
-   <h3>مذهبیان</h3>
-   <p>مجموعه‌ای از محتوای مذهبی، دعاها و مطالب معنوی.</p>
-   <small>برنامه مذهبی</small>
-   <br>
-   <a class="download" href="#" onclick="alert('لینک دانلود به‌زودی اضافه می‌شود');return false">دانلود برنامه</a>
-  </div>
-
-  <div class="product">
-   <div class="app-icon">🎮</div>
-   <h3>بازی‌های آریاگستر</h3>
-   <p>تجربه بازی‌های ساخته‌شده توسط تیم توسعه آریاگستر.</p>
-   <small>بازی اندرویدی</small>
-   <br>
-   <a class="download" href="#" onclick="alert('بازی‌ها به‌زودی معرفی می‌شوند');return false">مشاهده بازی‌ها</a>
-  </div>
-
-  <div class="product">
-   <div class="app-icon">🚀</div>
-   <h3>محصولات آینده</h3>
-   <p>پروژه‌های جدید و ایده‌های تازه در راه هستند.</p>
-   <small>به‌زودی</small>
-  </div>
- </div>
-</section>
-
-<section>
- <div class="news-box">
-  <h2>اخبار و اطلاعیه‌ها</h2>
-  <p>آخرین اخبار، معرفی محصولات و انتشار نسخه‌های جدید آریاگستر.</p>
-  <span style="color:#00d6a0;font-size:13px">اخبار جدید به‌زودی منتشر می‌شوند.</span>
- </div>
-</section>
-
-<section id="contact">
- <div class="section-title">
-  <h2>پشتیبانی آریاگستر</h2>
-  <p>ما آماده شنیدن نظرات و پیشنهادهای شما هستیم.</p>
- </div>
- <div class="contact">
-  <h3>📩 ارتباط با ما</h3>
-  <p>برای ارتباط با تیم آریاگستر، راه ارتباطی رسمی به‌زودی در این قسمت قرار می‌گیرد.</p>
- </div>
-</section>
+<div class="sectiontitle">🎉 جوک امروز</div>
+<div id="jokes"></div>
+<footer>جوکینو ۱.۵<br>ساخته‌شده توسط تیم آریاگستر ❤️</footer>
 </main>
-
-<footer>
- <strong>✦ آریاگستر</strong>
- <p>خلاقیت امروز، فناوری فردا</p>
- <p>تمام حقوق برای تیم آریاگستر محفوظ است.</p>
- <p>© 2026 AryaGostar</p>
-</footer>
-
+<div class="modal" id="supportModal" onclick="outsideClose(event)">
+<div class="modal-box">
+<div class="modal-head"><span>✨ انتخاب مبلغ حمایت</span><button class="close-modal" onclick="closeSupport()">×</button></div>
+<p class="modal-desc">هر مبلغی که دوست داری انتخاب کن 💗</p>
+<div class="amount-grid">
+<button class="amount" onclick="chooseAmount(50000,this)">۵۰ هزار تومان</button>
+<button class="amount" onclick="chooseAmount(100000,this)">۱۰۰ هزار تومان</button>
+<button class="amount" onclick="chooseAmount(200000,this)">۲۰۰ هزار تومان</button>
+<button class="amount" onclick="chooseAmount(500000,this)">۵۰۰ هزار تومان</button>
+<button class="amount" onclick="chooseAmount(1000000,this)">۱ میلیون تومان</button>
+<button class="amount active" onclick="chooseAmount(2000000,this)">۲ میلیون تومان</button>
+</div>
+<label class="custom-label" for="customAmount">یا مبلغ دلخواه خودت (تومان)</label>
+<input class="custom-input" id="customAmount" type="number" min="1" placeholder="مثلاً ۳۰۰۰۰" oninput="customAmountChanged()">
+<div class="selected-amount">مبلغ انتخابی:<strong id="selectedAmount">۲٬۰۰۰٬۰۰۰ تومان</strong></div>
+<button class="payment-disabled" disabled>🔒 پرداخت به‌زودی فعال می‌شود</button>
+<div class="payment-info">فعلاً این بخش فقط برای انتخاب و نمایش مبلغ است. پرداخت واقعی پس از فراهم شدن شرایط قانونی و موافقت والدین فعال خواهد شد.</div>
+</div>
+</div>
+<script>
+const jokes=[
+["مدرسه","معلم: چرا مشقت رو ننوشتی؟ دانش‌آموز: چون خودکارم مرخصی بود!"],
+["مدرسه","معلم: پایتخت ایران کجاست؟ دانش‌آموز: توی نقشه!"],
+["مدرسه","معلم: چرا دیر اومدی؟ دانش‌آموز: خواب دیدم مدرسه تعطیله، داشتم خوابمو ادامه می‌دادم!"],
+["مدرسه","معلم: دو دو تا چند میشه؟ دانش‌آموز: بستگی داره ماشین حساب چقدر شارژ داشته باشه!"],
+["مدرسه","معلم: چرا برگه‌ات سفیده؟ دانش‌آموز: جواب‌ها نامرئی‌ان!"],
+["مدرسه","دانش‌آموز: اجازه هست برم بیرون؟ معلم: برای چی؟ دانش‌آموز: برای اینکه دوباره بیام تو!"],
+["مدرسه","معلم: یک جمله با کلمه برق بساز. دانش‌آموز: برق رفت، بابام گفت چه خوب!"],
+["مدرسه","معلم: چرا کتابت خیسه؟ دانش‌آموز: از بس درس خوندم عرق کرد!"],
+["مدرسه","معلم: چرا به ساعت نگاه می‌کنی؟ دانش‌آموز: ببینم زنگ تفریح کی میاد!"],
+["مدرسه","دانش‌آموز: خانم اجازه، امروز امتحان داریم؟ معلم: بله. دانش‌آموز: پس من امروز غایبم!"],
+["مدرسه","معلم: بزرگ‌ترین آرزوت چیه؟ دانش‌آموز: اینکه زنگ آخر زودتر بخوره!"],
+["مدرسه","معلم: چرا دفترت خط‌خطیه؟ دانش‌آموز: دارم با درس‌ها مذاکره می‌کنم!"],
+["مدرسه","معلم: چرا جواب ندادی؟ دانش‌آموز: جوابم توی ذهنم بود، راهشو گم کرد!"],
+["مدرسه","معلم: با کلمه آرامش جمله بساز. دانش‌آموز: وقتی معلم میگه امتحان نداریم!"],
+["مدرسه","معلم: چرا کتاب رو باز نکردی؟ دانش‌آموز: نمی‌خواستم حریم خصوصیش به هم بخوره!"],
+["مدرسه","معلم: چند فصل داریم؟ دانش‌آموز: بستگی داره کتاب چند صفحه باشه!"],
+["مدرسه","معلم: چرا اینقدر ساکتی؟ دانش‌آموز: دارم به نمره‌هام فکر می‌کنم!"],
+["مدرسه","دانش‌آموز: مشقم رو خوردم! معلم: چرا؟ دانش‌آموز: گفتید باید درس رو هضم کنم!"],
+["مدرسه","معلم: فرق تو با کتاب چیه؟ دانش‌آموز: کتاب همیشه بازه، من همیشه خوابم!"],
+["مدرسه","معلم: چرا پاک‌کن نداری؟ دانش‌آموز: اشتباهاتم رو پذیرفتم!"],
+["فناوری","گوشیم گفت حافظه پره؛ گفتم منم از درس خوندن پرم!"],
+["فناوری","کامپیوترم هنگ کرد؛ بهش گفتم تو هم مثل من استراحت کن!"],
+["فناوری","رمز وای‌فای رو پرسیدم؛ گفت اول ثابت کن آدم قابل اعتمادی هستی!"],
+["فناوری","گوشی من اونقدر قدیمیه که وقتی روشنش می‌کنم خاطراتش لود میشه!"],
+["فناوری","به لپ‌تاپ گفتم چرا داغ کردی؟ گفت از دست کاربرم!"],
+["فناوری","اینترنت قطع شد؛ خانواده برای اولین بار همدیگه رو دیدن!"],
+["فناوری","گوشیم افتاد زمین؛ خودش گفت لطفاً آپدیت سقوط رو نصب نکن!"],
+["فناوری","کامپیوتر به من گفت رمز اشتباهه؛ گفتم خودمم همین حس رو دارم!"],
+["فناوری","گوشی گفت باتری ندارم؛ گفتم منم انرژی ندارم!"],
+["فناوری","به هوش مصنوعی گفتم یه جوک بگو؛ گفت اول اینترنتت رو وصل کن!"],
+["فناوری","شارژرم گم شد؛ گوشی گفت رابطه‌مون به آخر رسیده!"],
+["فناوری","وقتی اینترنت کند میشه، حتی فکر آدم هم لود نمیشه!"],
+["فناوری","گوشی من تشخیص چهره داره؛ ولی وقتی خواب‌آلودم منو نمی‌شناسه!"],
+["فناوری","به وای‌فای گفتم چرا ضعیفی؟ گفت از بس همه به من وصلن!"],
+["فناوری","گوشی گفت حافظه‌ات پر شده؛ گفتم خاطرات بد رو پاک کن!"],
+["فناوری","کامپیوترم ویروس گرفت؛ الان عطسه دیجیتالی می‌کنه!"],
+["فناوری","به پرینتر گفتم چرا چاپ نمی‌کنی؟ گفت امروز حوصله کاغذبازی ندارم!"],
+["فناوری","گوشی من انقدر باهوشه که وقتی درس باز می‌کنم خودش خاموش میشه!"],
+["فناوری","به بلوتوث گفتم وصل شو؛ گفت اول آشنا بشیم!"],
+["فناوری","اینترنت گفت من میرم؛ گفتم حداقل خداحافظی کن!"],
+["روزمره","مامان گفت اتاقت رو مرتب کن؛ گفتم دارم سبک زندگی هنری رو حفظ می‌کنم!"],
+["روزمره","رفتم یخچال رو باز کنم؛ یادم رفت دنبال چی می‌گشتم، ولی یه چیزی خوردم!"],
+["روزمره","وقتی میگن پنج دقیقه دیگه آماده باش، یعنی هنوز وقت داری!"],
+["روزمره","به بالش گفتم دلم برات تنگ شده؛ گفت منم منتظرتم!"],
+["روزمره","صبح زود بیدار شدم؛ خودم هم از این تصمیم تعجب کردم!"],
+["روزمره","بابا گفت پول روی درخت سبز نمیشه؛ گفتم پس چرا قبض‌ها رشد می‌کنن؟"],
+["روزمره","وقتی مهمون میاد، کنترل تلویزیون ناگهان ناپدید میشه!"],
+["روزمره","رفتم خرید نون؛ با کلی خوراکی برگشتم، نون یادم رفت!"],
+["روزمره","وقتی میگن خودت باش، منم میگم باشه ولی مسئولیتش با خودتون!"],
+["روزمره","ساعت زنگ زد؛ منم جواب ندادم!"],
+["روزمره","به آینه گفتم امروز چه خبره؟ گفت منم منتظرم تو تصمیم بگیری!"],
+["روزمره","وقتی میگن پول خوشبختی نمیاره، لطفاً پول رو به من بدید امتحان کنم!"],
+["روزمره","رفتم اتاقم چیزی بردارم؛ با سه تا سؤال جدید برگشتم!"],
+["روزمره","مامان گفت صداتو بیار پایین؛ گفتم صدام آسانسور نداره!"],
+["روزمره","وقتی میگن زندگی کوتاهه، من یاد صف نونوایی می‌افتم!"],
+["روزمره","گفتم امروز ورزش می‌کنم؛ از روی مبل بلند شدم و دوباره نشستم!"],
+["روزمره","وقتی میگن مثبت فکر کن، من شارژر رو مثبت و منفی می‌کنم!"],
+["روزمره","یخچال رو باز کردم؛ چراغش روشن شد، احساس کردم ستاره برنامه‌ام!"],
+["روزمره","گفتم از فردا آدم منظمی میشم؛ فردا گفت منو وارد این ماجرا نکن!"]
+];
+let category="همه";
+let favorites=JSON.parse(localStorage.getItem("jokinoFavs")||"[]");
+let seen=[];
+let current=-1;
+const fa=n=>Number(n).toLocaleString("fa-IR");
+function saveFav(){localStorage.setItem("jokinoFavs",JSON.stringify(favorites));updateStats()}
+function updateStats(){
+document.getElementById("total").textContent=fa(jokes.length);
+document.getElementById("favCount").textContent=fa(favorites.length);
+document.getElementById("shown").textContent=fa(seen.length);
+}
+function setCat(btn){
+document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+btn.classList.add("active");category=btn.dataset.cat;render();
+}
+function render(){
+const q=document.getElementById("search").value.trim();
+let list=jokes.map((j,i)=>({j,i})).filter(x=>{
+const matchCat=category==="همه"||x.j[0]===category||(category==="علاقه‌مندی"&&favorites.includes(x.i));
+return matchCat&&x.j[1].includes(q);
+});
+const area=document.getElementById("jokes");
+if(!list.length){area.innerHTML='<div class="empty">😕 جوکی پیدا نشد!</div>';updateStats();return}
+area.innerHTML=list.map(x=>`
+<div class="card">
+<div class="cardhead">
+<span class="tag">${x.j[0]==="مدرسه"?"🏫":x.j[0]==="فناوری"?"💻":"😂"} ${x.j[0]}</span>
+<button class="heart" onclick="toggleFav(${x.i})">${favorites.includes(x.i)?"❤️":"🤍"}</button>
+</div>
+<div class="joketext">${escapeHTML(x.j[1])}</div>
+<div class="actions">
+<button class="btn primary" onclick="copyJoke(${x.i})">📋 کپی</button>
+<button class="btn" onclick="shareJoke(${x.i})">📤 اشتراک</button>
+<button class="btn" onclick="randomJoke()">🎲 تصادفی</button>
+</div>
+</div>`).join("");
+updateStats();
+}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toggleFav(i){
+if(favorites.includes(i))favorites=favorites.filter(x=>x!==i);else favorites.push(i);
+saveFav();render();
+}
+function copyJoke(i){
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(jokes[i][1]).then(()=>alert("جوک کپی شد! 😂")).catch(()=>alert(jokes[i][1]));
+}else{alert(jokes[i][1])}
+}
+async function shareJoke(i){
+const text=jokes[i][1]+"\n\nاز جوکینو 😂";
+if(navigator.share){try{await navigator.share({text})}catch(e){}}
+else{copyJoke(i)}
+}
+function randomJoke(){
+if(seen.length>=jokes.length)seen=[];
+let available=jokes.map((_,i)=>i).filter(i=>!seen.includes(i));
+current=available[Math.floor(Math.random()*available.length)];
+seen.push(current);category="همه";
+document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.cat==="همه"));
+document.getElementById("search").value="";
+render();
+const cards=document.querySelectorAll(".card");
+const card=Array.from(cards).find(c=>c.textContent.includes(jokes[current][1]));
+if(card)card.scrollIntoView({behavior:"smooth",block:"center"});
+updateStats();
+}
+function toggleTheme(){
+document.body.classList.toggle("dark");
+const dark=document.body.classList.contains("dark");
+localStorage.setItem("jokinoDark",dark?"1":"0");
+document.getElementById("themeBtn").textContent=dark?"☀️":"🌙";
+}
+function openSupport(){document.getElementById("supportModal").classList.add("show")}
+function closeSupport(){document.getElementById("supportModal").classList.remove("show")}
+function outsideClose(e){if(e.target.id==="supportModal")closeSupport()}
+let selectedAmount=2000000;
+function chooseAmount(amount,btn){
+selectedAmount=amount;
+document.querySelectorAll(".amount").forEach(x=>x.classList.remove("active"));
+btn.classList.add("active");
+document.getElementById("customAmount").value="";
+showSelectedAmount();
+}
+function customAmountChanged(){
+const value=Number(document.getElementById("customAmount").value);
+selectedAmount=value>0?value:0;
+document.querySelectorAll(".amount").forEach(x=>x.classList.remove("active"));
+showSelectedAmount();
+}
+function showSelectedAmount(){
+document.getElementById("selectedAmount").textContent=selectedAmount>0?fa(selectedAmount)+" تومان":"مبلغی وارد نشده";
+}
+if(localStorage.getItem("jokinoDark")==="1"){
+document.body.classList.add("dark");
+document.getElementById("themeBtn").textContent="☀️";
+}
+render();
+</script>
 </body>
 </html>
